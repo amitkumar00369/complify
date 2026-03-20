@@ -1,0 +1,8 @@
+[
+  {
+    "standard": "IEC 60335",
+    "category": "Electrical",
+    "requirement": "Safety Test Required",
+    "mandatory": true
+  }
+]
